@@ -1,3 +1,6 @@
+update:
+  method: never # disables update checks and the "update lazygit" popups
+
 git:
   diffRenderers:
     - colorArg: always
